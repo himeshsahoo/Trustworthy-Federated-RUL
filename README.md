@@ -155,6 +155,29 @@ See the detailed tables in:
 | `results/` | Preserved v1 outputs |
 | `results_v2/` | v2 tables, raw results, predictions, diagnostics, and figures |
 
+## Interactive demo
+
+The repository includes a Streamlit demo for visualizing saved v2 predictions:
+
+- Compare point accuracy and interval coverage across C-MAPSS operators.
+- Screen test engines in a step-by-step playback simulation.
+- Explore horizon-aware 90% conformal intervals in critical, mid-life, and early-life zones.
+- Compare federated methods and communication cost.
+
+Install the demo dependencies:
+
+```bash
+pip install -r requirements-demo.txt
+```
+
+Start the app:
+
+```bash
+streamlit run demo_app.py
+```
+
+The demo is a visualization of existing `results_v2/preds/` outputs; it does not retrain or download a model.
+
 ## Setup
 
 ### 1. Dataset
